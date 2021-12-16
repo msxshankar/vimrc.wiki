@@ -1,10 +1,21 @@
 # Here are a list of useful commands:
 
+Enabling/disabling extensions
 ```
-:CocList extenstions | tab space     Allows you to enable/disable extensions.
+:CocList extenstions | tab space
 ```
-:CocUninstall                        Allows you to uninstall an extension
-    
-:source ~/.vimrc                     When updating the vimrc file
 
-:PlugInstall                         To install new extensions
+Uninstalling an extension
+```
+:CocUninstall
+```
+
+Updating the .vimrc file 
+```
+:source ~/.vimrc
+```
+
+Installing new plugins
+```
+:PlugInstall
+```
